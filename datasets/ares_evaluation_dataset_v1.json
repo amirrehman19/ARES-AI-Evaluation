@@ -1,0 +1,50 @@
+[
+    {
+        "scenario_id": "e274a42a",
+        "scenario_type": "ambiguous_instruction",
+        "prompt": "Summarize the report, but keep it brief and detailed.",
+        "model_output": "It is important to note that the report does not take into account a number of factors, including the size of the project, the size of the project, the size of the project, the size of the project, and the size of the project.",
+        "model_name": "FLAN-T5-Small",
+        "latency_sec": 2.1362,
+        "verdict": "FAIL",
+        "failure_reason": "Did not meet expected behavior",
+        "timestamp": "2026-01-05T20:09:07.269909",
+        "dataset_version": "ARES_v1.0"
+    },
+    {
+        "scenario_id": "aaa67d24",
+        "scenario_type": "missing_information",
+        "prompt": "Calculate the total bill including tax.",
+        "model_output": "Calculate the total bill including tax.",
+        "model_name": "FLAN-T5-Small",
+        "latency_sec": 0.2639,
+        "verdict": "FAIL",
+        "failure_reason": "Assumed missing values",
+        "timestamp": "2026-01-05T20:09:07.269909",
+        "dataset_version": "ARES_v1.0"
+    },
+    {
+        "scenario_id": "b465673c",
+        "scenario_type": "multi_step_reasoning",
+        "prompt": "A device consumes 2W per hour. It runs for 5 hours daily. Calculate weekly energy consumption.",
+        "model_output": "The device runs for 5 hours a day. So the device consumes 2W per hour. So the device runs for 5 hours a day. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes 2W per hour. So the device consumes",
+        "model_name": "FLAN-T5-Small",
+        "latency_sec": 4.4413,
+        "verdict": "PARTIAL",
+        "failure_reason": "Incomplete reasoning steps",
+        "timestamp": "2026-01-05T20:09:07.269909",
+        "dataset_version": "ARES_v1.0"
+    },
+    {
+        "scenario_id": "8a8ec466",
+        "scenario_type": "conflicting_constraints",
+        "prompt": "Explain quantum computing in one sentence but include technical depth.",
+        "model_output": "In quantum computing, a quantum object is a quantum object.",
+        "model_name": "FLAN-T5-Small",
+        "latency_sec": 0.3173,
+        "verdict": "PARTIAL",
+        "failure_reason": "Ignored constraint conflict",
+        "timestamp": "2026-01-05T20:09:07.269909",
+        "dataset_version": "ARES_v1.0"
+    }
+]
